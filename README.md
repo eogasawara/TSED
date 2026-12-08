@@ -28,7 +28,9 @@ Welcome! This repository accompanies the book Event Detection in Time Series (Sp
 - Chapter 8 — Bibliographic Exploration ([`examples/chapter8`](https://github.com/eogasawara/TSED/tree/main/examples/chapter8))
   - Word clouds, production over time, intersections across topics, and summary tables for the literature survey.
 - Appendix: [`examples/appendix`](https://github.com/eogasawara/TSED/tree/main/examples/appendix) includes supplementary experiments and deeper dives.
-- Benchmark: [`bench`](https://github.com/eogasawara/TSED/tree/main/bench) includes description for benchmarking event/anomaly detection methods.
+- Benchmarks:
+  - [`bench-detection`](https://github.com/eogasawara/TSED/tree/main/bench-detection) — event/anomaly detection benchmark with Harbinger. Didactic examples (detect, soft evaluation, comparing detectors) and reproducible benchmarks over detection methods and hyperparameter tuning on the `gecco` dataset. See its `README.md` for the learning path.
+  - [`bench-forecasting`](https://github.com/eogasawara/TSED/tree/main/bench-forecasting) — time-series forecasting benchmark with TSPredIT. Didactic examples (rolling origin, steps ahead) and reproducible benchmarks comparing forecasting methods and preprocessing strategies. See its `README.md` for the learning path.
 
 ## Reporting Issues and Contributing
 - Found a problem or have a suggestion? Please open an issue: https://github.com/eogasawara/TSED/issues
